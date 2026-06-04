@@ -21,7 +21,7 @@
     "svelte-preprocess": "^5.0.4",
     "tslib": "^2.6.2",
     "typescript": "^5.2.2",
-    "vite": "^4.4.11"
+    "vite": "^6.4.2"
   },
   "dependencies": {
     "@airgap/beacon-sdk": "4.1.0",
